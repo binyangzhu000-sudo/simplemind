@@ -38,7 +38,7 @@ The APIs remain identical between all supported providers / models:
       <td><code>"us.anthropic.claude-sonnet-5-5"</code></td>
     </tr>
     <tr>
-      <td><a href="https://www.atlascloud.ai/docs">Atlas Cloud</a></td>
+      <td><a href="https://www.atlascloud.ai/docs?utm_source=github&utm_medium=link&utm_campaign=simplemind">Atlas Cloud</a></td>
       <td><code>"atlascloud"</code></td>
       <td><code>"deepseek-ai/deepseek-v4-flash"</code></td>
     </tr>
